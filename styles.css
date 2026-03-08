@@ -1,0 +1,33 @@
+body {
+  background-color: #172c44;
+  font-family: "Segoe UI", Tahoma, Geneva, Verdana, sans-serif;
+}
+
+.card {
+  max-width: 500px;
+  margin: auto;
+  background-color: #6298d4;
+  border-radius: 1rem;
+  box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+  padding: 1.5rem;
+}
+
+h2,
+p,
+label {
+  color: #ffffff;
+}
+
+button {
+  width: 100%;
+  padding: 0.6rem;
+}
+
+img {
+  max-width: 350px;
+  width: 100%;
+  border-radius: 12px;
+  box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1);
+  display: block;
+  margin: 1.5rem auto 0 auto;
+}
